@@ -1,4 +1,6 @@
-# LyVee — Request account & data deletion
+# LyVee — Account & data deletion
+
+**Effective date:** December 3, 2026
 
 Use this page to request deletion of your LyVee account and associated data. You do **not** need the app installed to submit a request.
 
@@ -6,11 +8,11 @@ Use this page to request deletion of your LyVee account and associated data. You
 
 Email **lyveelabs@gmail.com** with:
 
-- **Subject:** `LyVee account deletion request`
+- **Subject:** LyVee account deletion request
 - The **email address** on your LyVee account
 - Optional: your display name
 
-You can also send the same request from the LyVee app: **Settings → Send feedback** (or **Request account deletion**), or by emailing from the address linked to your account.
+You can also send the same request from the LyVee app: **Settings → Request account deletion** (or **Send feedback**), or by emailing from the address linked to your account.
 
 ## What we delete
 
@@ -25,7 +27,7 @@ After we verify the request, we delete account and associated app data, includin
 
 Shared household content created by **other** members of a group is not deleted solely because you leave; group owners may still have their own data.
 
-## What we may retain (and why)
+## What we may retain
 
 We may retain limited information when required for:
 
@@ -48,4 +50,4 @@ Account deletion is **permanent**. You will lose access to LyVee groups and cont
 
 Questions about deletion: **lyveelabs@gmail.com**
 
-Operator: the individual developer publishing LyVee under the name “LyVee Labs”
+LyVee is provided by Hung Do, operating as LyVee Labs.

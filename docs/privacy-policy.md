@@ -1,65 +1,109 @@
-# LyVee Privacy Policy
+# Privacy Policy — LyVee
 
-**Last updated:** July 19, 2026
+**Effective date:** December 3, 2026
 
-This Privacy Policy explains how LyVee (“we,” “us,” or “our”) — the individual developer publishing LyVee under the name “LyVee Labs” — collects, uses, shares, and protects information when you use our mobile applications and related services (the “Service”). By using the Service, you acknowledge this Policy. If you do not agree, do not use the Service.
+LyVee (“the App”) is provided by Hung Do, operating as LyVee Labs (“we,” “us”).
 
-## 1. Scope
+This Privacy Policy explains what information is involved when you use the App. By using the App, you agree to this policy.
 
-This Policy applies to personal information we process in connection with LyVee. It does not apply to third-party websites, apps, or services that we do not control, including Google when you use Google Sign-In.
+## Summary
 
-## 2. Information we collect
+- The App **does** require an account (email, Sign in with Apple, or Google Sign-In).
+- Household content you create is stored in **our cloud** (Firebase) so members of your groups can stay in sync.
+- We use that data to run shared tasks, calendar, trips, documents, expenses, comments, and reminders.
+- We do **not** sell your personal information.
+- We do **not** use the App for third-party advertising or tracking for ads.
 
-Account information: name, email address, authentication identifiers, and password credentials when you use email sign-in (passwords are handled by our authentication provider and are not readable by us as plain text).
+## Information we process
 
-Profile and membership data: groups you belong to, roles (such as owner or member), and invite-related information.
+### Account and profile
 
-User content: information you create or upload in the Service, such as tasks, calendar items, documents metadata, trip plans, expenses and settlements, comments, and feedback you submit.
+When you create or sign in to an account, we process:
 
-Device and technical data: device identifiers used for push notifications (such as push tokens), app version, and basic diagnostic information needed to operate the Service. Usage signals inherent to cloud sync (such as timestamps for creates and updates).
+- Name and email address
+- Authentication identifiers from email sign-in, Sign in with Apple, or Google Sign-In
+- Password credentials for email sign-in (handled by our authentication provider; we do not store passwords as plain text)
 
-We do not require access to your contacts or photos unless a future feature asks for permission and you grant it.
+### Group and household content
 
-## 3. How we use information
+To provide shared household features, we store content you and other members create in groups, such as:
 
-We use information to: create and manage accounts; provide group sharing and real-time sync; send reminders and activity notifications you enable; operate expense and trip features; respond to feedback and support requests; maintain security and prevent abuse; and improve reliability and features of the Service. We use information only as needed to provide LyVee and related communications.
+- Groups you belong to, roles (for example owner or member), and invite-related information
+- Tasks, calendar items, documents metadata, trip plans, expenses and settlements, comments, and feedback you submit
 
-## 4. How sharing works inside groups
+Content you add to a group may be visible to other members of that group based on the App’s visibility and permission settings. Do not put information in a shared group that you are not comfortable sharing with those members.
 
-LyVee is designed for shared households and groups. Content you add to a group may be visible to other members of that group based on the Service’s visibility and permission settings. Group owners and managers may invite or remove members. Do not put information in a shared group that you are not comfortable sharing with those members.
+### Device and technical data
 
-## 5. Service providers and subprocessors
+We may process:
 
-We use trusted providers to run the Service, including Google Firebase for authentication, database hosting, and related backend functions, and Expo / Apple / Google infrastructure for app distribution and push delivery where applicable. These providers process data on our instructions to provide their services. When you choose Google Sign-In, Google also processes information under its own policies.
+- Push notification tokens and related device identifiers used to deliver reminders
+- App version and basic diagnostic information needed to operate the service
+- Usage signals inherent to cloud sync (for example create/update timestamps)
 
-## 6. We do not sell personal information
+Location is used only when you search for places while planning trips, and only if you grant permission. We do not require access to your contacts or photos unless a future feature asks and you grant it.
 
-We do not sell your personal information. We do not share personal information for cross-context behavioral advertising as those terms are commonly defined under US state privacy laws. We may disclose information if required by law, to protect rights and safety, or in connection with a merger, acquisition, or asset transfer, subject to appropriate safeguards.
+### Sign-in providers
 
-## 7. Retention
+If you choose Sign in with Apple or Google Sign-In, Apple or Google also process information under their own policies. This Privacy Policy does not control those third-party services.
 
-We retain account and content data for as long as your account is active and as needed to provide the Service. We may retain limited records after deletion when required for security, dispute resolution, legal compliance, or backups, for a period consistent with those purposes.
+## How we use information
 
-## 8. Security
+We use the information above to:
 
-We use reasonable administrative and technical measures appropriate to the nature of the Service, including encrypted transport and provider-managed authentication. No method of transmission or storage is completely secure. You can help protect your account by using a strong password and protecting your devices.
+- Create and manage accounts
+- Provide group sharing and real-time sync
+- Send reminders and activity notifications you enable
+- Operate expense, trip, document, and collaboration features
+- Respond to feedback and support requests
+- Maintain security, prevent abuse, and improve reliability
 
-## 9. Your choices and rights
+We do **not** use this information to build advertising profiles or to track you across other companies’ apps and websites for ads.
 
-Depending on where you live, you may have rights to access, correct, delete, or export personal information, or to object to or restrict certain processing. You can update some account details in Settings, leave groups, and manage notification permissions in your device settings. To request account or data assistance, email lyveelabs@gmail.com or use in-app feedback in Settings. We will respond as required by applicable law. You may also have the right to appeal a denial of a privacy request where local law provides that right.
+## Sharing
 
-## 10. Children
+We do not sell personal information.
 
-LyVee is not directed to children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us personal information, contact us at lyveelabs@gmail.com and we will take appropriate steps to delete it.
+We may share limited data with:
 
-## 11. International processing
+- Infrastructure providers that host the App backend (currently Google Firebase and related services), processing on our behalf
+- Expo / Apple / Google systems involved in app distribution and push delivery where applicable
+- Other members of groups you join, for content shared inside those groups
 
-We may process information in the United States and other countries where our service providers operate. If you use the Service from another country, you understand that your information may be transferred to and processed in locations that may have different data-protection rules than your own.
+We may disclose information if required by law or to protect rights, safety, or the integrity of the service. We may also transfer information in connection with a merger, acquisition, or asset transfer, subject to appropriate safeguards.
 
-## 12. Changes to this Policy
+## Data retention
 
-We may update this Privacy Policy from time to time. We will post the updated Policy in the app and revise the “Last updated” date. If changes are material, we will provide additional notice as appropriate. Continued use of the Service after an update means you acknowledge the revised Policy, except where law requires a different form of consent.
+- **While your account is active:** we retain account and content data as needed to provide the App.
+- **After deletion:** we delete account-linked data as described in our Account Deletion page. We may retain limited records for security, disputes, legal compliance, or backups for a period consistent with those purposes.
 
-## 13. Contact
+## Security
 
-For privacy questions or requests, email lyveelabs@gmail.com, or use the in-app feedback option in Settings.
+We take reasonable measures to protect the App and backend, including encrypted transport and provider-managed authentication. No method of transmission or storage is 100% secure. You can help by using a strong password (for email sign-in) and protecting your devices.
+
+## Children’s privacy
+
+The App is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information to us through the App, contact us and we will take appropriate steps.
+
+## Your choices
+
+- Update some account details in Settings
+- Leave groups and manage notification permissions on your device
+- Request account or data assistance by email or in-app feedback
+- Request account deletion (see the LyVee Account Deletion page linked from the store listing)
+
+Depending on where you live, you may have rights to access, correct, delete, or obtain information about certain personal data, or to appeal a denial where local law provides that right. Email us at the address below to make a request. We will respond as required by applicable law.
+
+## International processing
+
+We may process information in the United States and other countries where our service providers operate. If you use the App from another country, your information may be transferred to and processed in locations that may have different data-protection rules than your own.
+
+## Changes
+
+We may update this Privacy Policy from time to time. The effective date at the top will change when we do. Continued use of the App after an update means you accept the revised policy, except where law requires a different form of consent.
+
+## Contact
+
+Email: **lyveelabs@gmail.com**
+
+Subject ideas: “LyVee privacy” or “LyVee data request”
