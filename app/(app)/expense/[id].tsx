@@ -472,7 +472,8 @@ export default function ExpenseGroupDetailScreen() {
         : null;
 
     let amountLabel = formatExpenseMoney(expense.amountCents, expenseGroup!.currency);
-    let amountStyle = styles.expenseAmount;
+    let amountStyle: typeof styles.expenseAmount | typeof styles.expenseSettled =
+      styles.expenseAmount;
     if (fullySettled) {
       amountLabel = 'Settled';
       amountStyle = styles.expenseSettled;

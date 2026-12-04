@@ -1,13 +1,16 @@
 import React, { useMemo, useState } from 'react';
 import { StyleSheet } from 'react-native';
-import { withLayoutContext } from 'expo-router';
+import {
+  withLayoutContext,
+  type TabNavigationState,
+} from 'expo-router';
 import { Drawer } from 'react-native-drawer-layout';
 import {
   createMaterialTopTabNavigator,
   type MaterialTopTabNavigationEventMap,
   type MaterialTopTabNavigationOptions,
 } from '@react-navigation/material-top-tabs';
-import type { ParamListBase, TabNavigationState } from '@react-navigation/native';
+import type { ParamListBase } from '@react-navigation/native';
 import { useApp } from '../../../src/context/AppContext';
 import { AppDrawerProvider } from '../../../src/context/AppDrawerContext';
 import { LoadingScreen } from '../../../src/components/LoadingScreen';

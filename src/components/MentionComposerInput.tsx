@@ -352,7 +352,7 @@ const styles = StyleSheet.create({
     borderColor: colors.primary,
   },
   overlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.md,
   },

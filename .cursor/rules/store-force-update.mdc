@@ -5,17 +5,10 @@ alwaysApply: true
 
 # Store builds & force-update (`config/appUpdate`)
 
-## Live store builds (1.0.1, as of 2026-10-02)
+## Live store builds (1.0.2, as of 2026-11-04)
 
 | Platform | Marketing version | Native build | Firestore minimum |
 |----------|-------------------|--------------|-------------------|
-| **Android (Play)** | `1.0.1` | versionCode **27** | unset (do not set 27) |
-| **iOS (App Store)** | `1.0.1` | buildNumber **33** | unset (do not set 33) |
-
-## Next release in review / EAS (1.0.2, as of 2026-11-01)
-
-| Platform | Marketing version | Native build | Set after this is live |
-|----------|-------------------|--------------|------------------------|
 | **Android (Play)** | `1.0.2` | versionCode **29** | `minAndroidVersionCode: 29` |
 | **iOS (App Store)** | `1.0.2` | buildNumber **36** | `minIosBuildNumber: 36` |
 
@@ -24,10 +17,9 @@ alwaysApply: true
 
 ### Firebase update status
 
-- **Cleared (2026-10-02):** force-update mins are off. `iosAppStoreId` remains `"6772774046"`. Live installs are still Android **27** and iOS **33**.
-- **Do not** set mins on 1.0.1 (`27` / `33`). Those binaries misread the build number and blocked themselves.
-- **1.0.2** reads `Application.nativeBuildVersion` from `expo-application` and fails open if the number is missing. EAS builds: Android **29**, iOS **36**.
-- **After 1.0.2 is live on both stores:** set `minAndroidVersionCode: 29` and `minIosBuildNumber: 36`. Leave `minAppVersion` unset. Do not set mins before users can install 29/36.
+- **Force update on (2026-11-04):** `config/appUpdate` has `minAndroidVersionCode: 29`, `minIosBuildNumber: 36`, `iosAppStoreId: "6772774046"`. `minAppVersion` unset. Rules locked again (client write false).
+- Live store floor is 1.0.2 (Android **29** / iOS **36**). Older installs get the prompt on next cold start.
+- Do **not** set mins back to 1.0.1 builds (`27` / `33`).
 
 ## When the user asks to update Firebase after publish
 

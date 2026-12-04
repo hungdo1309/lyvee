@@ -1,6 +1,8 @@
 import React, { useRef } from 'react';
-import { View, Text, StyleSheet } from 'react-native';
-import { Swipeable, TouchableOpacity } from 'react-native-gesture-handler';
+import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+import Swipeable, {
+  type SwipeableMethods,
+} from 'react-native-gesture-handler/ReanimatedSwipeable';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import { User, Group } from '../types';
@@ -36,7 +38,7 @@ export function GroupMemberRow({
   disabled = false,
   onAction,
 }: GroupMemberRowProps) {
-  const swipeRef = useRef<Swipeable>(null);
+  const swipeRef = useRef<SwipeableMethods>(null);
   const role = getMemberRole(group, member.id);
   const roleLabel = getRoleLabel(role);
   const roleActions = getRoleAssignmentActions(actions);
@@ -136,8 +138,8 @@ export function GroupMemberRow({
       overshootRight={false}
       friction={1}
       rightThreshold={SWIPE_SNAP_THRESHOLD}
-      activeOffsetX={[-10, 10]}
-      failOffsetY={[-12, 12]}
+      dragOffsetFromRight={-10}
+      dragOffsetFromLeft={10}
     >
       {row}
     </Swipeable>

@@ -5,14 +5,8 @@
     "version": "1.0.2",
     "orientation": "default",
     "icon": "./assets/icon.png",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "cover",
-      "backgroundColor": "#EDE8F5"
-    },
     "userInterfaceStyle": "light",
     "scheme": "lyvee",
-    "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.lyvee.app",
@@ -48,6 +42,11 @@
       [
         "expo-build-properties",
         {
+          "android": {
+            "enableMinifyInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true,
+            "extraProguardRules": "-keep class com.swmansion.reanimated.** { *; }\n-keep class com.facebook.react.turbomodule.** { *; }\n-keep class com.swmansion.rnscreens.** { *; }"
+          },
           "ios": {
             "extraPods": [
               {
@@ -71,7 +70,9 @@
         }
       ],
       "expo-router",
+      "expo-font",
       "expo-secure-store",
+      "expo-status-bar",
       "expo-apple-authentication",
       [
         "expo-notifications",

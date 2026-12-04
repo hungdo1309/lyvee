@@ -7,9 +7,10 @@ import {
   Pressable,
   ActivityIndicator,
   TextInput,
-  InteractionManager,
 } from 'react-native';
-import { Swipeable } from 'react-native-gesture-handler';
+import Swipeable, {
+  type SwipeableMethods,
+} from 'react-native-gesture-handler/ReanimatedSwipeable';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { formatDistanceToNow, parseISO } from 'date-fns';
 import { Item, User } from '../types';
@@ -244,7 +245,7 @@ const CommentRow = React.memo(function CommentRow({
   onCloseReactionPicker,
   onShowReactionDetails,
 }: CommentRowProps) {
-  const swipeRef = useRef<Swipeable>(null);
+  const swipeRef = useRef<SwipeableMethods>(null);
   const isOwn = comment.authorId === currentUserId;
   const isReply = variant === 'reply';
 
@@ -336,8 +337,8 @@ const CommentRow = React.memo(function CommentRow({
       overshootRight={false}
       friction={1}
       rightThreshold={SWIPE_SNAP_THRESHOLD}
-      activeOffsetX={[-10, 10]}
-      failOffsetY={[-12, 12]}
+      dragOffsetFromRight={-10}
+      dragOffsetFromLeft={10}
     >
       {row}
     </Swipeable>
@@ -454,7 +455,7 @@ export function ItemComments({
     let active = true;
     let unsubscribe: (() => void) | undefined;
 
-    const task = InteractionManager.runAfterInteractions(() => {
+    const idleHandle = requestIdleCallback(() => {
       if (!active) return;
 
       setLoading(true);
@@ -488,7 +489,7 @@ export function ItemComments({
 
     return () => {
       active = false;
-      task.cancel();
+      cancelIdleCallback(idleHandle);
       unsubscribe?.();
     };
   }, [item.id]);

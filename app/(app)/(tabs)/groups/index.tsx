@@ -4,7 +4,6 @@ import {
   Text,
   StyleSheet,
   TextInput,
-  InteractionManager,
 } from 'react-native';
 import { appAlert } from '../../../../src/utils/dialog';
 import { FlatList } from 'react-native-gesture-handler';
@@ -35,7 +34,7 @@ import {
 import { colors, layout, radius, spacing, typography } from '../../../../src/constants/theme';
 
 function focusTextInput(ref: React.RefObject<TextInput | null>) {
-  InteractionManager.runAfterInteractions(() => {
+  requestIdleCallback(() => {
     requestAnimationFrame(() => {
       setTimeout(() => {
         ref.current?.focus();
