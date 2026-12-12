@@ -1,26 +1,28 @@
-# Lyvee
+# LyVee
 
-Shared life management for households and groups. Everything is an **Item** — tasks, activities, documents, and reminders unified under one model.
+Shared household organizer for families and close groups. Tasks, calendar, trips, documents, and expense splits stay in sync in one app.
 
-## Tech Stack
+## Tech stack
 
-- **React Native** (Expo SDK 56)
-- **Firebase** (Auth + Firestore)
-- **Expo Notifications** (local push reminders)
+- **Expo SDK 58** / React Native 0.88 / React 19
 - **Expo Router** (file-based navigation)
+- **Firebase** (Auth + Firestore)
+- **Expo Notifications** (push reminders)
+- **EAS** for development, preview, and store builds
 
 ## Features
 
-- Email/password authentication with session persistence
-- Groups with invite codes for household members
-- Unified Item system (task · activity · document)
-- Calendar-centric month view with dot indicators
-- Recurring items (daily, weekly, monthly, yearly)
-- Visibility controls (everyone, private, custom)
-- Real-time sync via Firestore listeners
-- Local notifications for upcoming items
+- Sign in with email/password, **Google**, or **Sign in with Apple** (iOS)
+- Groups with invite codes and member roles
+- Home dashboard for overdue items, upcoming plans, and unsettled balances
+- Unified items: tasks, activities, and documents (with expiration reminders)
+- Shared calendar with recurrence and visibility controls
+- Trips with itineraries and trip-linked expenses
+- Expense groups: splits, balances, and settle-up
+- Comments, mentions, and push reminders
+- In-app account deletion request
 
-## Getting Started
+## Getting started
 
 ### 1. Install dependencies
 
@@ -28,73 +30,64 @@ Shared life management for households and groups. Everything is an **Item** — 
 npm install
 ```
 
-### 2. Configure Firebase
+### 2. Configure environment
 
-1. Create a project at [Firebase Console](https://console.firebase.google.com)
-2. Enable **Email/Password** authentication
-3. Create a **Firestore** database
-4. Copy `.env.example` to `.env` and fill in your credentials:
+Copy `.env.example` to `.env` and fill in Firebase (and Google Sign-In client IDs if you use Google auth):
 
 ```bash
 cp .env.example .env
 ```
 
-### 3. Deploy Firestore rules
+### 3. Deploy Firestore rules / indexes
 
 ```bash
-firebase deploy --only firestore:rules,firestore:indexes
+npm run deploy:firebase
 ```
 
-Or manually paste `firestore.rules` and `firestore.indexes.json` in the Firebase Console.
+Or deploy only rules/indexes from the Firebase Console using `firestore.rules` and `firestore.indexes.json`.
 
-### 4. Run the app
+### 4. Run locally
 
 ```bash
-npx expo start
+npm start
 ```
 
-Scan the QR code with Expo Go, or press `a` for Android / `i` for iOS simulator.
+Use a **development or preview EAS build** for Google Sign-In and full native behavior. Expo Go does not cover every native module this app uses.
 
-## Project Structure
+### Store builds
+
+```bash
+npm run build:all          # production iOS + Android
+npm run submit:ios
+npm run submit:android
+```
+
+## Project structure
 
 ```
 app/                    # Expo Router screens
-  (auth)/               # Login & signup
-  (app)/                # Main tabs (calendar, items, groups, settings)
-  (app)/item/           # Item create & detail modals
+  (auth)/               # Login, signup, legal screens
+  (app)/                # Signed-in app (tabs + stacks)
+    (tabs)/             # Home, calendar, trips, expenses, groups, settings
+    item/ trip/ expense/ group/
 src/
-  components/           # Reusable UI components
-  config/               # Firebase initialization
-  constants/            # Theme & design tokens
-  context/              # Auth & app state providers
-  services/             # Firebase service layer
-  types/                # TypeScript data models
-  utils/                # Date & recurrence helpers
+  components/           # Shared UI
+  constants/            # Theme, legal copy, store URLs
+  context/              # App / auth providers
+  services/             # Firestore & domain logic
+  types/                # TypeScript models
+docs/                   # Store listing drafts, Privacy / Support / Account deletion
 ```
 
-## Data Model
+## Legal / store docs
 
-### Item (unified)
+Public listing copy lives under `docs/` (markdown) and `docs/word/` (Word exports). Regenerate Word files with:
 
-| Field | Type | Description |
-|-------|------|-------------|
-| `type` | task · activity · document | What kind of item |
-| `dateTime` | ISO string | When it happens |
-| `recurringRule` | object | Repeat schedule |
-| `visibility` | everyone · private · custom | Who can see it |
-| `assignedTo` | userId[] | Assigned members |
-| `tags` | string[] | Labels for filtering |
+```bash
+python scripts/generate_store_legal_docs.py
+```
 
-### Group
-
-Shared workspace with invite codes. All items belong to a group.
-
-## Architecture Notes
-
-- **Single Item model** — no separate task/event/reminder systems
-- **Real-time sync** — Firestore `onSnapshot` listeners in context providers
-- **Client-side visibility** — items filtered by visibility rules after fetch
-- **Local notifications** — scheduled on device when items sync
+Publish shareable https links (Google Docs or similar) for Privacy, Terms, Support, and Account Deletion before store submission.
 
 ## License
 
